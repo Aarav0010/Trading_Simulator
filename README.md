@@ -207,16 +207,3 @@ This project demonstrates:
 ## 📝 License
 
 This project is for educational purposes and demonstrates high-performance C++ programming techniques for quantitative trading applications.
-
----
-
-**Perfect for HRT SWE Intern Applications!** 🎯
-
-This project showcases the exact skills HRT looks for:
-- Ultra-low latency C++ programming
-- Financial market understanding
-- High-performance system design
-- Concurrent programming expertise
-- Performance optimization skills
-
-
